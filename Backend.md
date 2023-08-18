@@ -1,6 +1,18 @@
 # Introduction
 The ICard App uses an Express backend which interacts with a MongoDB database, the backend is stored within its own folder
 
+# Getting Started
+Environment variables are stored within a .env file that is placed within the /backend/src folder. The following items are present within the environment variables file:
+* MONGO_URI_PROD: url for production mongodb database
+* MONGO_URI_TEST: url for testing mongodb database
+* MONGO_URI_STAG: url for staging mongodb database
+* API_KEY: api key for accessing some of the backend endpoints
+* VERSION: what state is the backend application in i.e. (staging, testing, production)
+* SALT_ROUNDS: Integer representing the cost function for hash computation
+* CLIENT_ID: Client ID for OAuth through google
+* GOOGLE_CLOUD_STORAGE_JSON: json containing relevant data for the google cloud storage api
+* JSON_SECRET: secret used for javascript web token
+
 # Parts of the Backend
 The code for the backend is stored within the directory "/backend/src". The top-level code is app.js, this is where the remainder of the backend code is directly/indirectly included. The following sections describes the backend parts and the directory where they can be found
 
