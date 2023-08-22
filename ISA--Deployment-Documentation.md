@@ -94,13 +94,13 @@ Create a .gitignore file to exclude specific files or directories. (e.g., /node_
 
 Using the following commands to deploy your application via Heroku:
 
-git add .
-git commit -m "Added a Procfile."
-heroku login
-Enter your Heroku credentials.
-...
-heroku create example-app
-Creating example-app... done, stack is cedar
-http://example-app-1234567890ab.herokuapp.com/ | git@heroku.com:arcane-lowlands-8408.git
-Git remote heroku added
-git push heroku main
+* git add .
+* git commit -m "Added a Procfile."
+* heroku login
+* Enter your Heroku credentials.
+* ...
+* heroku create example-app
+* Creating example-app... done, stack is cedar
+* http://example-app-1234567890ab.herokuapp.com/ | git@heroku.com:arcane-lowlands-8408.git
+* Git remote heroku added
+* git push heroku main
