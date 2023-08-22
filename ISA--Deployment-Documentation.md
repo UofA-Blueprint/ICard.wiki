@@ -57,7 +57,7 @@ netlify deploy --dir dist
 # Back End
 Source For Deploying Back End To Web: https://devcenter.heroku.com/articles/deploying-nodejs
 
-Deploying a Back-End with Heroku****
+## Deploying a Back-End with Heroku
 
 Prerequisites
 You need to have have Node.js and npm installed, your Node.js app, a Heroku account, and the Heroku CLI.
