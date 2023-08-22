@@ -65,4 +65,18 @@ Source For Deploying Back End To Web: https://devcenter.heroku.com/articles/depl
 3. A free Heroku account.
 4. The Heroku CLI.
 
-Declare App Dependencies:
+1. 
+
+2. 
+
+3. 
+
+4. 
+
+5.
+
+6.
+
+7.
+
+8.
