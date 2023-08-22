@@ -7,7 +7,7 @@ Source For Deploying Front End To Web: https://docs.expo.dev/distribution/publis
 ## Locally
 1. Install the expo package which contains the Expo CLI used for starting the dev server using:
 
-yarn add expo
+### yarn add expo
 
 2. Then you can use Expo CLI to install the web dependencies in your project using:
 
