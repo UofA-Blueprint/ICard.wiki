@@ -7,7 +7,7 @@ Source For Deploying Front End To Web: https://docs.expo.dev/distribution/publis
 ## Locally
 1. Install the expo package which contains the Expo CLI used for starting the dev server using:
 
-### yarn add expo
+yarn add expo
 
 2. Then you can use Expo CLI to install the web dependencies in your project using:
 
@@ -27,13 +27,13 @@ This will host your app from a secure origin like https://localhost:19006/, it w
 
 *If you already have your build created, have tried running it locally, and are confident with how it works, you can skip this section and start trying to reply using one of the methods below like Netlify or Firebase*
 
-Creating a build of the project is the first step to publishing a web app. Whether you want to serve it locally or host it on a third-party service, you'll need to export all JavaScript and assets of a project. This is known as a static bundle. It can be exported by running the following command:
+1. Creating a build of the project is the first step to publishing a web app. Whether you want to serve it locally or host it on a third-party service, you'll need to export all JavaScript and assets of a project. This is known as a static bundle. It can be exported by running the following command:
 
-Run the universal export command to compile the project for web and create the build:
+2. Run the universal export command to compile the project for web and create the build:
 
 npx expo export -p web
 
-Serve the web app locally by using the Serve CLI to quickly test locally how your website will be hosted in production. Run the following command to serve the static bundle:
+3. Serve the web app locally by using the Serve CLI to quickly test locally how your website will be hosted in production. Run the following command to serve the static bundle:
 If you're using static rendering, then you can serve the static bundle with the following command:
 
 npx serve dist
