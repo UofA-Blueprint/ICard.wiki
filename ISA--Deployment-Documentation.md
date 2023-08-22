@@ -37,11 +37,10 @@ This will host your app from a secure origin like https://localhost:19006/, it w
 
 npx expo export -p web
 
-3. Serve the web app locally by using the Serve CLI to quickly test locally how your website will be hosted in production. If you're using static rendering, then you can serve the static bundle with the following command:
+3. a) Serve the web app locally by using the Serve CLI to quickly test locally how your website will be hosted in production. If you're using static rendering, then you can serve the static bundle with the following command:
 
 npx serve dist
-
-Otherwise, use the --single flag to redirect all requests to the single dist/index.html file.
+3. b) Otherwise, use the --single flag to redirect all requests to the single dist/index.html file.
 
 npx serve dist --single
 
