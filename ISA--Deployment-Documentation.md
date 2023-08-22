@@ -1,10 +1,10 @@
-# Front End:
+# Front End
 
 **How To Deploy Web Applications Using Expo:**
 Source For Deploying Front End Locally: https://docs.expo.dev/workflow/web/
 Source For Deploying Front End To Web: https://docs.expo.dev/distribution/publishing-websites/
 
-## Locally:
+## Locally
 Install the expo package which contains the Expo CLI used for starting the dev server using:
 
 yarn add expo
@@ -23,7 +23,7 @@ npx expo start --web
 
 This will host your app from a secure origin like https://localhost:19006/, it won’t necessarily be the exact number of 19006, but it could be.
 
-## Deploying To Web:
+## Deploying To Web
 
 *If you already have your build created, have tried running it locally, and are confident with how it works, you can skip this section and start trying to reply using one of the methods below like Netlify or Firebase*
 
@@ -53,12 +53,12 @@ Deploy the web build folder by running the following command:
 
 netlify deploy --dir dist
 
-# Back End:
+# Back End
 Source For Deploying Back End To Web: https://devcenter.heroku.com/articles/deploying-nodejs
 
 Deploying a Back-End with Heroku****
 
-Prerequisites:
+Prerequisites
 You need to have have Node.js and npm installed, your Node.js app, a Heroku account, and the Heroku CLI.
 
 Declare App Dependencies:
