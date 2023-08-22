@@ -65,9 +65,42 @@ Source For Deploying Back End To Web: https://devcenter.heroku.com/articles/depl
 3. A free Heroku account.
 4. The Heroku CLI.
 
-## Declare App Dependencies:
-The package.json file defines dependencies for your application.
-Create a package.json file using npm init in your app's root directory. You can leave the prompts blank if desired.
-Use npm install <package> to install dependencies and automatically update the package.json file.
+**Specify a Start Script**
+To determine how to start your app, Heroku first looks for a [Procfile](https://devcenter.heroku.com/articles/procfile). If no Procfile exists for a Node.js app, we attempt to start a default web process via the [start script](https://docs.npmjs.com/misc/scripts) in your package.json.
+
+The command in a web process type must bind to the port number [specified in the PORT environment variable](https://devcenter.heroku.com/articles/dynos#local-environment-variables). If it doesn’t, the dyno doesn’t start.
+
+For more information, see [Best Practices for Node.js Development](https://devcenter.heroku.com/articles/node-best-practices#hook-things-up) and [Heroku Node.js Support](https://devcenter.heroku.com/articles/nodejs-support#default-web-process-type).
 
 
+**Build Your App and Run It Locally**
+
+1. Install the dependencies by running:
+
+npm install
+
+Start your app locally using the "heroku local" command which is installed when the Heroku CLI is installed:
+
+heroku local web --port 5001
+
+Your app now runs on http://localhost:5001/.
+
+**How To keep Build Artifacts Out of Git**
+
+You should not include node_modules in your Git repository.
+Create a .gitignore file to exclude specific files or directories. (e.g., /node_modules, npm-debug.log, .DS_Store, /*.env) from version control.
+
+**Deploy Your Application To Heroku**
+
+Using the following commands to deploy your application via Heroku:
+
+git add .
+git commit -m "Added a Procfile."
+heroku login
+Enter your Heroku credentials.
+...
+heroku create example-app
+Creating example-app... done, stack is cedar
+http://example-app-1234567890ab.herokuapp.com/ | git@heroku.com:arcane-lowlands-8408.git
+Git remote heroku added
+git push heroku main
