@@ -65,18 +65,9 @@ Source For Deploying Back End To Web: https://devcenter.heroku.com/articles/depl
 3. A free Heroku account.
 4. The Heroku CLI.
 
-1. 
+## Declare App Dependencies:
+The package.json file defines dependencies for your application.
+Create a package.json file using npm init in your app's root directory. You can leave the prompts blank if desired.
+Use npm install <package> to install dependencies and automatically update the package.json file.
 
-2. 
 
-3. 
-
-4. 
-
-5.
-
-6.
-
-7.
-
-8.
