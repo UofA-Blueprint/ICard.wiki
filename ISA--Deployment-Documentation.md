@@ -43,13 +43,13 @@ Otherwise, use the --single flag to redirect all requests to the single dist/ind
 npx serve dist --single
 
 ## Netlify:
-Netlify has one of the highest compatibility with Expo web apps.
+**Netlify has one of the highest compatibility with Expo web apps.**
 
-To start manual deployment using the Netlify CDN, you can install the Netlify CLI by running the following command:
+1. To start manual deployment using the Netlify CDN, you can install the Netlify CLI by running the following command:
 
 npm install -g netlify-cli
 
-Deploy the web build folder by running the following command:
+2. Deploy the web build folder by running the following command:
 
 netlify deploy --dir dist
 
