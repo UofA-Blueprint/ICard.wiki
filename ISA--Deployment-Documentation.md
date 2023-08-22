@@ -6,6 +6,8 @@ Source For Deploying Front End Locally: https://docs.expo.dev/workflow/web/
 
 Source For Deploying Front End To Web: https://docs.expo.dev/distribution/publishing-websites/
 
+Source For Deploying Heroku On The Back End:
+
 ## Locally
 1. Install the expo package which contains the Expo CLI used for starting the dev server using:
 
