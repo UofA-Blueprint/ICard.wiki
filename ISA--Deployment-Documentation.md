@@ -5,19 +5,19 @@ Source For Deploying Front End Locally: https://docs.expo.dev/workflow/web/
 Source For Deploying Front End To Web: https://docs.expo.dev/distribution/publishing-websites/
 
 ## Locally
-Install the expo package which contains the Expo CLI used for starting the dev server using:
+1. Install the expo package which contains the Expo CLI used for starting the dev server using:
 
 yarn add expo
 
-Then you can use Expo CLI to install the web dependencies in your project using:
+2. Then you can use Expo CLI to install the web dependencies in your project using:
 
 npx expo install react-dom react-native-web @expo/webpack-config
 
-Update the entry file by modifying the entry file to use “registerRootComponent” instead of “AppRegistry.registerComponent”:
+3. Update the entry file by modifying the entry file to use “registerRootComponent” instead of “AppRegistry.registerComponent”:
 
 ![image](https://github.com/UofA-Blueprint/ICard/assets/90410232/ec53873a-9a32-43b9-b412-ece4c854a540)
 
-Start the dev server with the command:
+4. Start the dev server with the command:
 
 npx expo start --web
 
