@@ -59,7 +59,10 @@ Source For Deploying Back End To Web: https://devcenter.heroku.com/articles/depl
 
 ## Deploying a Back-End with Heroku
 
-Prerequisites
-You need to have have Node.js and npm installed, your Node.js app, a Heroku account, and the Heroku CLI.
+**Prerequisites**
+1. You need to have have Node.js and npm installed.
+2. An existing Node.js app.
+3. A free Heroku account.
+4. The Heroku CLI.
 
 Declare App Dependencies:
