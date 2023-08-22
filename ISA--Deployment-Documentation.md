@@ -73,24 +73,24 @@ The command in a web process type must bind to the port number [specified in the
 For more information, see [Best Practices for Node.js Development](https://devcenter.heroku.com/articles/node-best-practices#hook-things-up) and [Heroku Node.js Support](https://devcenter.heroku.com/articles/nodejs-support#default-web-process-type).
 
 
-**Build Your App and Run It Locally**
+### Build Your App and Run It Locally
 
 1. Install the dependencies by running:
 
 npm install
 
-Start your app locally using the "heroku local" command which is installed when the Heroku CLI is installed:
+2. Start your app locally using the "heroku local" command which is installed when the Heroku CLI is installed:
 
 heroku local web --port 5001
 
-Your app now runs on http://localhost:5001/.
+3. Your app now runs on http://localhost:5001/.
 
-**How To keep Build Artifacts Out of Git**
+### How To keep Build Artifacts Out of Git
 
 You should not include node_modules in your Git repository.
 Create a .gitignore file to exclude specific files or directories. (e.g., /node_modules, npm-debug.log, .DS_Store, /*.env) from version control.
 
-**Deploy Your Application To Heroku**
+### Deploy Your Application To Heroku
 
 Using the following commands to deploy your application via Heroku:
 
